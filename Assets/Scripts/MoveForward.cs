@@ -25,6 +25,7 @@ public class MoveForward : MonoBehaviour
         if (transform.position.z < bottomBound)
         {
             Destroy(gameObject);
+            Debug.Log("Game Over");
         }
     }
 }

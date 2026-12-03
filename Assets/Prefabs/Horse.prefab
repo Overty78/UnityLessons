@@ -1400,6 +1400,7 @@ GameObject:
   - component: {fileID: 7673525833550004039}
   - component: {fileID: 2928784431417377049}
   - component: {fileID: 5661704378407180656}
+  - component: {fileID: 5463935269195854372}
   m_Layer: 0
   m_Name: Horse
   m_TagString: Untagged
@@ -1465,6 +1466,27 @@ MonoBehaviour:
   speed: 5
   topBound: 50
   bottomBound: -10
+--- !u!65 &5463935269195854372
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5778798339879133440}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 11.918621, y: 37.957035, z: 44.261047}
+  m_Center: {x: -0.0685215, y: 18.56949, z: 4.5909834}
 --- !u!1 &6016973096107852066
 GameObject:
   m_ObjectHideFlags: 0

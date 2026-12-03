@@ -563,6 +563,7 @@ GameObject:
   - component: {fileID: 86829464755061221}
   - component: {fileID: 140051635651767644}
   - component: {fileID: 6628589953616041346}
+  - component: {fileID: 6707609395791644310}
   m_Layer: 0
   m_Name: Stag
   m_TagString: Untagged
@@ -632,6 +633,27 @@ MonoBehaviour:
   speed: 6
   topBound: 50
   bottomBound: -10
+--- !u!65 &6707609395791644310
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3995692638382970898}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.17435807, y: 0.48974845, z: 0.43653077}
+  m_Center: {x: 0.0047349283, y: 0.23145126, z: 0.048139423}
 --- !u!1 &6035960699156637974
 GameObject:
   m_ObjectHideFlags: 0

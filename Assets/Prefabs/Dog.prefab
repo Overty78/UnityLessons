@@ -1796,6 +1796,7 @@ GameObject:
   - component: {fileID: 3721622193592460243}
   - component: {fileID: 1183077823364573069}
   - component: {fileID: 480855764050734008}
+  - component: {fileID: 3954566806435621679}
   m_Layer: 0
   m_Name: Dog
   m_TagString: Untagged
@@ -1892,6 +1893,27 @@ MonoBehaviour:
   speed: 7
   topBound: 50
   bottomBound: -10
+--- !u!65 &3954566806435621679
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2128267303653269436}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.097479455, y: 0.20421472, z: 0.27216044}
+  m_Center: {x: -0.00000008278423, y: 0.0968988, z: 0.029710041}
 --- !u!1 &2247992662968872623
 GameObject:
   m_ObjectHideFlags: 0

@@ -1180,6 +1180,7 @@ GameObject:
   - component: {fileID: 1584944905333536695}
   - component: {fileID: 935514598640581424}
   - component: {fileID: 5036146028874788581}
+  - component: {fileID: 1194683444314207607}
   m_Layer: 0
   m_Name: Chiken
   m_TagString: Untagged
@@ -1247,6 +1248,27 @@ MonoBehaviour:
   speed: 2
   topBound: 50
   bottomBound: -10
+--- !u!65 &1194683444314207607
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8021655748209905570}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 9.478482, y: 16.356073, z: 20.332687}
+  m_Center: {x: -0.032593805, y: 8.099921, z: 1.2875066}
 --- !u!1 &8238498006474575368
 GameObject:
   m_ObjectHideFlags: 0
